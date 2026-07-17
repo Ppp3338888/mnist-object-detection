@@ -1,0 +1,26 @@
+# Virtual environment
+mnist_env/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# TensorFlow Datasets cache (downloaded MNIST data)
+tensorflow_datasets/
+
+# Generated outputs from the script
+sanity_check_training.png
+training_curves.png
+final_predictions.png
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Jupyter checkpoints (if used)
+.ipynb_checkpoints/
